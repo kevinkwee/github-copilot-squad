@@ -1,5 +1,8 @@
 # GitHub Copilot Squad
 
+> [!NOTE]
+> I no longer maintain this repository, but you can find the leaner, actively maintained setup in the [GitHub Copilot Squad Simplified repository](https://github.com/kevinkwee/github-copilot-squad-simplified). Thanks for stopping by!
+
 A custom multi-agent orchestration setup for **GitHub Copilot coding agent**.
 
 This repo defines a 4-agent team with clear roles:
